@@ -1,4 +1,4 @@
-const CACHE='kapital-shell-v5';
+const CACHE='kapital-shell-v6';
 const BASE='/kapital-app/';
 const ASSETS=[BASE,BASE+'index.html',BASE+'style.css',BASE+'app.js',BASE+'manifest.webmanifest',BASE+'icon-192.png',BASE+'icon-512.png'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS)).then(()=>self.skipWaiting())));
