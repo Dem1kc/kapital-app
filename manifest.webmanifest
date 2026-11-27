@@ -1,0 +1,16 @@
+{
+  "id": "/kapital-app/",
+  "name": "Kapital — личные финансы",
+  "short_name": "Kapital",
+  "lang": "ru",
+  "start_url": "/kapital-app/",
+  "scope": "/kapital-app/",
+  "display": "standalone",
+  "background_color": "#f4f7f4",
+  "theme_color": "#102b23",
+  "description": "Автономная система управления личными финансами",
+  "icons": [
+    {"src":"/kapital-app/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},
+    {"src":"/kapital-app/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}
