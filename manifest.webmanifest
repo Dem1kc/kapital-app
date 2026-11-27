@@ -6,8 +6,8 @@
   "start_url": "/kapital-app/",
   "scope": "/kapital-app/",
   "display": "standalone",
-  "background_color": "#080d0c",
-  "theme_color": "#080d0c",
+  "background_color": "#090d0f",
+  "theme_color": "#090d0f",
   "description": "Автономная система управления личными финансами",
   "icons": [
     {
