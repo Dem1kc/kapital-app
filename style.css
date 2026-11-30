@@ -110,3 +110,18 @@ html,body{background:#090d0f;color:var(--ink)}body{background:radial-gradient(el
 #hintText{width:100%;min-height:120px;resize:vertical;background:#0d1518;color:#f2f7f4;border:1px solid #2b3b40;border-radius:12px;padding:12px;font:inherit;line-height:1.5}
 #hintText:focus{outline:2px solid #25c978;border-color:#25c978}
 @media(max-width:760px){.account-symbol-button{flex:none}.hint-edit-label{font-size:8px}.hint-chevron{font-size:22px}}
+
+/* Kapital 3.0 additions */
+.kapital-six-nav{grid-template-columns:repeat(6,minmax(0,1fr));}
+.document-note{padding:14px 16px;border:1px solid rgba(50,205,130,.18);background:rgba(30,150,90,.07);border-radius:14px;margin:12px 0 18px}
+.document-note p{font-size:12px;line-height:1.6;margin:7px 0 0}
+.doc-list{display:grid;gap:8px}
+.doc-item{display:flex;align-items:center;gap:12px;padding:12px;border:1px solid var(--line,rgba(255,255,255,.08));border-radius:13px;background:rgba(255,255,255,.025)}
+.doc-icon{width:42px;height:42px;display:grid;place-items:center;border-radius:11px;background:rgba(37,201,120,.12);color:#39d98a;font-weight:800;font-size:11px;flex-shrink:0}
+.doc-info{display:grid;gap:4px;min-width:0;flex:1}
+.doc-info b{font-size:13px;overflow-wrap:anywhere}
+.doc-info small,.feature-tile small{font-size:11px;color:var(--muted,#94a09b)}
+.feature-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.feature-tile{display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:15px;border:1px solid var(--line,rgba(255,255,255,.08));border-radius:13px;background:rgba(255,255,255,.025);color:inherit;text-align:left;cursor:pointer;min-height:76px}
+.feature-tile b{font-size:13px}.feature-tile:hover{border-color:rgba(37,201,120,.45)}
+@media(max-width:640px){.feature-grid{grid-template-columns:1fr 1fr}.kapital-six-nav button{min-width:0;padding:7px 1px}.kapital-six-nav small{font-size:9px}.kapital-six-nav i{font-size:17px}}
