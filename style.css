@@ -159,3 +159,53 @@ html,body{background:#090d0f;color:var(--ink)}body{background:radial-gradient(el
   .mobile-nav.kapital-six-nav button i{font-size:19px;line-height:21px}
   .mobile-nav.kapital-six-nav button small{font-size:9px;line-height:12px}
 }
+
+/* Kapital 3.3 — keep the first navigation item fully visible on iPhone */
+@media(max-width:760px){
+  .mobile-nav.kapital-six-nav{scroll-padding-inline:9px;scroll-snap-type:x proximity;}
+  .mobile-nav.kapital-six-nav button{scroll-snap-align:start;}
+}
+
+
+/* Kapital 3.4 — six tabs always visible without horizontal clipping */
+@media(max-width:760px){
+  .mobile-nav.kapital-six-nav{
+    display:grid !important;
+    grid-template-columns:repeat(6,minmax(0,1fr)) !important;
+    gap:2px;
+    overflow:hidden !important;
+    justify-content:stretch;
+    padding:7px 5px calc(7px + env(safe-area-inset-bottom));
+    scroll-snap-type:none;
+    touch-action:pan-y;
+  }
+  .mobile-nav.kapital-six-nav button{
+    min-width:0 !important;
+    width:100%;
+    flex:initial !important;
+    padding:5px 1px;
+    gap:3px;
+    overflow:hidden;
+  }
+  .mobile-nav.kapital-six-nav button i{font-size:18px;line-height:20px}
+  .mobile-nav.kapital-six-nav button small{
+    display:block;
+    max-width:100%;
+    font-size:clamp(7px,2.1vw,9px);
+    line-height:11px;
+    white-space:nowrap;
+    letter-spacing:-.15px;
+  }
+}
+
+/* Kapital 4.0 — extended tools */
+#financeQuestionForm{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+#financeQuestionForm input{flex:1;min-width:180px}
+.document-preview{max-height:65vh;overflow:auto;text-align:center;border-radius:14px;background:rgba(0,0,0,.18);padding:10px}
+.document-preview img{display:block;margin:auto;border-radius:10px}
+#universalResults{margin-top:14px}
+[data-rate-currency]{font-variant-numeric:tabular-nums}
+@media(max-width:760px){#financeQuestionForm{align-items:stretch}#financeQuestionForm button{width:100%}}
+
+/* Kapital 4.1 local interface lock */
+.app-lock{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:24px;background:rgba(5,10,12,.97);backdrop-filter:blur(18px)}.app-lock.hidden{display:none}.app-lock-card{width:min(100%,390px);padding:30px 24px;border:1px solid #26373b;border-radius:24px;background:linear-gradient(145deg,#172126,#0e1518);color:#f3f7f5;box-shadow:0 24px 80px #0009;text-align:center}.app-lock-card .brand-mark{margin:0 auto 18px}.app-lock-card h2{margin:0 0 8px;font-size:23px}.app-lock-card p{color:#9aa9a4;font-size:13px;line-height:1.55}.app-lock-card .form-field{text-align:left;margin:20px 0 12px;color:#c7d2ce}.app-lock-card input{width:100%;margin-top:7px;padding:14px;border:1px solid #34464b;border-radius:12px;background:#0a1114;color:#fff;font-size:20px;letter-spacing:8px;text-align:center}.app-lock-card .btn{width:100%;justify-content:center}.app-lock-card small{display:block;margin-top:16px;color:#7f908a;font-size:10px;line-height:1.5}.lock-error{min-height:20px;color:#ff8c83;font-size:12px;margin:6px 0}
