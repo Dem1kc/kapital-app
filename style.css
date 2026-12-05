@@ -209,3 +209,23 @@ html,body{background:#090d0f;color:var(--ink)}body{background:radial-gradient(el
 
 /* Kapital 4.1 local interface lock */
 .app-lock{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:24px;background:rgba(5,10,12,.97);backdrop-filter:blur(18px)}.app-lock.hidden{display:none}.app-lock-card{width:min(100%,390px);padding:30px 24px;border:1px solid #26373b;border-radius:24px;background:linear-gradient(145deg,#172126,#0e1518);color:#f3f7f5;box-shadow:0 24px 80px #0009;text-align:center}.app-lock-card .brand-mark{margin:0 auto 18px}.app-lock-card h2{margin:0 0 8px;font-size:23px}.app-lock-card p{color:#9aa9a4;font-size:13px;line-height:1.55}.app-lock-card .form-field{text-align:left;margin:20px 0 12px;color:#c7d2ce}.app-lock-card input{width:100%;margin-top:7px;padding:14px;border:1px solid #34464b;border-radius:12px;background:#0a1114;color:#fff;font-size:20px;letter-spacing:8px;text-align:center}.app-lock-card .btn{width:100%;justify-content:center}.app-lock-card small{display:block;margin-top:16px;color:#7f908a;font-size:10px;line-height:1.5}.lock-error{min-height:20px;color:#ff8c83;font-size:12px;margin:6px 0}
+
+
+/* Kapital 4.4 — dashboard quick access tools */
+.home-tools-panel{margin:0 0 16px}
+.home-tool-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.home-tool-tile{position:relative;display:flex;align-items:center;gap:10px;min-width:0;padding:11px 10px;border:1px solid #26363a;border-radius:14px;background:linear-gradient(145deg,#172126,#11191d);color:#e6efea;text-align:left;cursor:pointer;transition:border-color .18s,transform .18s,background .18s}
+.home-tool-tile:active{transform:scale(.985);border-color:#347e55}
+.home-tool-tile:hover{border-color:#347e55;background:linear-gradient(145deg,#1b2b26,#121c1e)}
+.home-tool-icon{display:grid;place-items:center;flex:0 0 38px;width:38px;height:38px;border-radius:12px;background:#1c382b;color:#4ce294;font-size:21px;font-weight:650}
+.home-tool-copy{display:grid;gap:4px;min-width:0;flex:1}
+.home-tool-copy b{font-size:11px;line-height:1.25;font-weight:700}
+.home-tool-copy small{font-size:9px;line-height:1.25;color:#8f9e98}
+.home-tool-arrow{color:#638777;font-size:20px;line-height:1}
+.home-tool-setting-row{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #283438}
+.home-tool-setting-row>div{display:grid;gap:3px;flex:1;min-width:0}
+.home-tool-setting-row b{font-size:12px}.home-tool-setting-row small{font-size:10px;color:#93a09a}
+.home-tool-move{display:flex;gap:5px}
+.home-tool-move button{width:32px;height:32px;border:1px solid #33443e;border-radius:9px;background:#17231e;color:#b8e7ca;font-size:17px}
+.home-tool-move button:disabled{opacity:.3}
+@media(max-width:390px){.home-tool-grid{gap:7px}.home-tool-tile{padding:9px 7px;gap:8px}.home-tool-icon{flex-basis:34px;width:34px;height:34px}.home-tool-copy b{font-size:10px}.home-tool-copy small{font-size:8px}}
