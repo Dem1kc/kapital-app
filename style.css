@@ -317,3 +317,32 @@ body{background:radial-gradient(ellipse 75% 34% at 50% -12%,rgba(31,111,75,.22),
 }
 @media(prefers-reduced-motion:no-preference){.panel,.stat-card,.account-card,.goal-card,.budget-card,.quick-actions button{animation:kapital-enter .38s ease both}@keyframes kapital-enter{from{opacity:.88;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}}
 @media(prefers-reduced-motion:reduce){.panel,.stat-card,.account-card,.goal-card,.budget-card,.quick-actions button{animation:none!important;transition:none!important}}
+
+
+/* Kapital 5.0 — focused dashboard hierarchy and unified quick access */
+.quick-access-section{padding:0;margin:0 0 18px}
+.quick-access-head{margin:0 2px 11px}
+.quick-access-head b{font-size:14px;letter-spacing:-.2px}
+.quick-access-head small{font-size:10px}
+.quick-actions{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;max-width:none}
+.quick-actions button{min-width:0;min-height:91px;padding:12px 5px 10px;border-radius:16px;background:linear-gradient(150deg,#172329,#11191d);border:1px solid #293a40;box-shadow:0 7px 18px rgba(0,0,0,.18)}
+.quick-actions button i{width:39px;height:39px;border-radius:13px;font-size:19px}
+.quick-actions button span{font-size:10px;line-height:1.2;text-align:center;overflow-wrap:anywhere}
+.expense-panel{position:relative;overflow:hidden}
+.expense-panel:after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 100% 0%,rgba(38,218,143,.055),transparent 48%)}
+.expense-panel .panel-head,.expense-panel .expense-overview,.expense-panel .category-legend{position:relative;z-index:1}
+@media(max-width:760px){
+  #content:has(.dark-balance-card){display:flex;flex-direction:column;gap:0}
+  .expense-panel{order:0;margin:7px 0 13px}
+  .dark-balance-card{order:1;margin:0 0 15px}
+  .quick-access-section{order:2;margin:0 0 19px}
+  .home-dashboard{order:3}
+  .recent-panel{order:4}
+  .quick-insight{order:5}
+  .quick-actions{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+  .quick-actions button{min-height:83px;padding:10px 3px 9px}
+  .quick-actions button span{font-size:clamp(8px,2.5vw,10px)}
+}
+@media(max-width:360px){
+  .quick-actions{grid-template-columns:repeat(3,minmax(0,1fr))}
+}

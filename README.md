@@ -166,3 +166,13 @@ OCR для фото чеков и сканированных PDF в этой с�
 - Quick Access settings allow adding/removing available shortcuts and changing their order.
 - Fixed persistence behavior: when a default shortcut is unchecked, it remains removed after saving and reopening the app.
 - Updated service worker cache to `kapital-shell-v47`.
+
+
+## Kapital 5.0 — обновление интерфейса
+
+- На главной странице аналитика расходов расположена первой, перед карточкой общего баланса.
+- Панель быстрого доступа объединяет переходы к разделам и дополнительные инструменты; её состав и порядок настраиваются отдельно.
+- Остальные инструменты доступны во вкладке «Ещё».
+- Суммы категорий на главной странице рассчитываются в основной валюте так же, как и в аналитике.
+- База IndexedDB и структура финансовых записей не менялись.
+- Версия кеша Service Worker обновлена до `kapital-shell-v50`.
