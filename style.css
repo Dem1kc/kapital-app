@@ -231,3 +231,89 @@ html,body{background:#090d0f;color:var(--ink)}body{background:radial-gradient(el
 .home-tool-move button{width:32px;height:32px;border:1px solid #33443e;border-radius:9px;background:#17231e;color:#b8e7ca;font-size:17px}
 .home-tool-move button:disabled{opacity:.3}
 @media(max-width:390px){.home-tool-grid{gap:7px}.home-tool-tile{padding:9px 7px;gap:8px}.home-tool-icon{flex-basis:34px;width:34px;height:34px}.home-tool-copy b{font-size:10px}.home-tool-copy small{font-size:8px}}
+
+/* KAPITAL 4.5 PREMIUM — Graphite & Emerald visual refresh */
+:root{
+  --bg:#080d0f;--surface:#121a1e;--ink:#f4f8f6;--muted:#91a19b;--line:#26363a;
+  --forest:#07110d;--forest-2:#10251b;--green:#25d995;--green-2:#54e8a8;
+  --mint:#11271d;--mint-2:#14251e;--radius:20px;
+  --shadow:0 14px 36px rgba(0,0,0,.28);--shadow-hover:0 18px 42px rgba(0,0,0,.38)
+}
+html,body{background:#080d0f;color:var(--ink)}
+body{background:radial-gradient(ellipse 75% 34% at 50% -12%,rgba(31,111,75,.22),transparent 72%),#080d0f}
+.sidebar{background:linear-gradient(180deg,#0d1718 0%,#090f12 100%);border-right:1px solid #26383a}
+.brand-mark{background:linear-gradient(145deg,#48edaa,#08794d);box-shadow:0 8px 24px #10bd7540}
+.side-nav button.active{background:linear-gradient(100deg,#153b2a,#122a21);border-color:#285a40;box-shadow:inset 3px 0 #25d995;color:#f2fff8}
+.topbar{background:rgba(9,16,18,.88);border-color:#243337;backdrop-filter:blur(22px)}
+.local-pill{background:#11271e;border-color:#28543d;color:#a8efc7}
+.page-wrap{max-width:1320px}
+.stat-card,.panel,.account-card,.goal-card,.budget-card{background:linear-gradient(145deg,#172126 0%,#11191d 78%);border-color:#293a3e;box-shadow:0 12px 30px rgba(0,0,0,.24);transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+.stat-card:hover,.account-card:hover,.goal-card:hover,.budget-card:hover{transform:translateY(-2px);border-color:#367452;box-shadow:0 17px 38px rgba(0,0,0,.34)}
+.panel{padding:21px}
+.panel-title{font-size:14px;letter-spacing:-.25px;color:#f1f7f3}
+.hero-card,.dark-balance-card{background:radial-gradient(ellipse at 86% 0%,rgba(37,217,149,.24),transparent 42%),linear-gradient(120deg,#14221f 0%,#10191d 58%,#10251c 100%);border:1px solid #315845;box-shadow:0 18px 46px rgba(0,0,0,.36)}
+.dark-balance-card{border-radius:23px}
+.hero-orb{background:#39e7a1;box-shadow:0 0 0 5px rgba(37,217,149,.12),0 0 18px rgba(37,217,149,.5)}
+.hero-value{letter-spacing:-1.9px;text-shadow:0 4px 24px rgba(0,0,0,.18)}
+.balance-spark{filter:drop-shadow(0 0 8px rgba(37,217,149,.2))}
+.quick-access-section{margin:17px 0 21px}
+.quick-access-head{margin-bottom:11px}
+.quick-access-head b{font-size:13px;letter-spacing:-.1px;color:#f0f7f3}
+.quick-actions{gap:12px;max-width:760px}
+.quick-actions button{position:relative;overflow:hidden;background:linear-gradient(150deg,#182329,#11191d);border:1px solid #2b3c40;border-radius:17px;padding:14px 8px 12px;box-shadow:0 9px 22px rgba(0,0,0,.22);transition:transform .2s,border-color .2s,background .2s}
+.quick-actions button:before{content:"";position:absolute;inset:0;background:linear-gradient(130deg,rgba(37,217,149,.08),transparent 55%);opacity:0;transition:opacity .2s}
+.quick-actions button:hover{transform:translateY(-2px);border-color:#397e59}
+.quick-actions button:hover:before{opacity:1}
+.quick-actions button i{width:42px;height:42px;border-radius:14px;background:linear-gradient(145deg,#1b3d2c,#173027);color:#4ce9a3;box-shadow:inset 0 0 0 1px rgba(65,226,151,.1)}
+.quick-actions button span{font-size:10px;color:#dce8e1;font-weight:700}
+.home-tool-tile{background:linear-gradient(145deg,#19252a,#11191d);border-color:#2b3b40;border-radius:16px}
+.home-tool-icon{background:linear-gradient(145deg,#1b3d2d,#173027);color:#4ce9a3}
+.home-tool-tile:hover{border-color:#3a805b}
+.expense-panel,.recent-panel,.goal-highlight{background:linear-gradient(145deg,#172126,#11191d);border:1px solid #293a3e;border-radius:19px}
+.expense-total{font-weight:800;letter-spacing:-.8px}
+.donut{filter:drop-shadow(0 8px 18px rgba(0,0,0,.22))}
+.quick-insight{background:linear-gradient(110deg,#153b2b,#11281f);border:1px solid #2c6847;border-radius:17px}
+.quick-insight .insight-icon{background:#204a34;color:#75efb0}
+.tx-row{border-color:#26363a}
+.tx-icon{border:1px solid rgba(57,222,145,.08)}
+.btn-primary{background:linear-gradient(135deg,#35e7a0,#12a967);color:#04160d;box-shadow:0 8px 22px rgba(24,205,127,.2)}
+.btn-primary:hover{background:linear-gradient(135deg,#59edb1,#20c77e);box-shadow:0 10px 26px rgba(24,205,127,.28)}
+.btn-light{background:#172a21;border-color:#2b513c;color:#8cebb7}
+.text-link,.btn-ghost{color:#55e4a0}
+.progress span,.category-track span{background:linear-gradient(90deg,#14b875,#4ce9a3)}
+.chart-bar{background:linear-gradient(180deg,#5aefad,#0d9b61)}
+.badge{background:#173326;border-color:#2b6042;color:#9af0bf}
+.mobile-nav{background:rgba(9,16,18,.94);border-top:1px solid #26383b;backdrop-filter:blur(24px);box-shadow:0 -12px 32px rgba(0,0,0,.35)}
+.mobile-nav button.active{background:linear-gradient(180deg,#183b2b,#12281e);color:#54e9a5;box-shadow:inset 0 0 0 1px rgba(68,225,151,.1)}
+.mobile-nav button.active i{filter:drop-shadow(0 0 7px rgba(37,217,149,.25))}
+.dialog{background:linear-gradient(145deg,#172126,#10181c);border-color:#2b3b40}
+.dialog-actions{background:#121a1e}
+.toast{background:#173b2a;border:1px solid #2b6545}
+.footer-note{color:#71827b}
+@media(min-width:761px){
+ .page-wrap{padding-top:40px}
+ .dark-balance-card{min-height:224px;padding:29px 32px}
+ .home-dashboard{gap:17px}
+ .panel{border-radius:20px}
+ .mobile-nav{display:none}
+}
+@media(max-width:760px){
+ body{background:#080d0f}
+ .topbar{height:64px;padding:0 18px;background:rgba(8,14,16,.94)}
+ .page-wrap{padding:8px 15px 20px}
+ .dark-balance-card{margin:7px 0 15px;padding:21px 19px 17px;border-radius:21px;min-height:151px}
+ .dark-balance-card .hero-value{font-size:clamp(29px,8vw,34px);letter-spacing:-1.25px}
+ .quick-actions{gap:8px;margin:2px 0 20px}
+ .quick-actions button{padding:11px 2px 10px;border-radius:15px;min-width:0}
+ .quick-actions button i{width:38px;height:38px;border-radius:13px}
+ .quick-actions button span{font-size:clamp(8px,2.4vw,10px)}
+ .expense-panel,.recent-panel{border-radius:18px;padding:16px}
+ .quick-insight{border-radius:16px}
+ .mobile-nav.kapital-six-nav{display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:1px;padding:7px 5px calc(7px + env(safe-area-inset-bottom));background:rgba(9,16,18,.96)}
+ .mobile-nav.kapital-six-nav button{min-width:0!important;width:100%;padding:5px 0;gap:3px}
+ .mobile-nav.kapital-six-nav button i{font-size:18px;line-height:20px}
+ .mobile-nav.kapital-six-nav button small{font-size:clamp(7px,2.15vw,9px);letter-spacing:-.2px}
+ .panel{padding:15px}
+}
+@media(prefers-reduced-motion:no-preference){.panel,.stat-card,.account-card,.goal-card,.budget-card,.quick-actions button{animation:kapital-enter .38s ease both}@keyframes kapital-enter{from{opacity:.88;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}}
+@media(prefers-reduced-motion:reduce){.panel,.stat-card,.account-card,.goal-card,.budget-card,.quick-actions button{animation:none!important;transition:none!important}}
