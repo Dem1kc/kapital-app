@@ -159,3 +159,10 @@ OCR для фото чеков и сканированных PDF в этой с�
 
 ## Kapital 4.4.1 — Настраиваемый быстрый доступ
 На главном экране добавлен блок «Быстрый доступ». Через «Настроить» можно включать и отключать основные разделы и инструменты Kapital, а также менять их порядок. Выбор сохраняется локально в IndexedDB (ключ настроек `quickAccessItems`). По умолчанию отображаются «Операции», «Счета», «Цели» и «Аналитика». Остальные функции остаются доступны в блоке «Инструменты Kapital».
+
+
+## Kapital 4.5.1 — Dashboard layout update
+- Expense analytics card moved to the very top of the home screen, before the balance card and quick-access panel.
+- Quick Access settings allow adding/removing available shortcuts and changing their order.
+- Fixed persistence behavior: when a default shortcut is unchecked, it remains removed after saving and reopening the app.
+- Updated service worker cache to `kapital-shell-v47`.
